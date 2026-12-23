@@ -79,12 +79,3 @@
 .timetable small{display:block;font-size:.8rem;color:#697787}
 .timetable thead td,.timetable tbody th{position:sticky;left:0;background:#fff}
 @media(max-width:800px){.timetable{font-size:.87rem;min-width:760px}.timetable th,.timetable td{padding:11px 10px}}
-
-/* Inicio: accesos a las páginas internas */
-.quick-section{padding-top:0}
-.quick-links{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
-.quick-links a{display:block;padding:20px 24px;border:1px solid #dce2e9;border-top:3px solid var(--gold);border-radius:6px;background:#fff;text-decoration:none}
-.quick-links a:hover{background:#f7f9fb}
-.quick-links strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;color:var(--navy)}
-.quick-links span{font-size:.93rem;color:#5c6877}
-@media(max-width:800px){.quick-links{grid-template-columns:1fr;gap:12px}}
