@@ -85,3 +85,10 @@
 .hero-v2 .hero-art img{object-position:32% 50%}
 @media(max-width:800px){.hero-v2 .hero-art{aspect-ratio:2/1}}
 @media(max-width:520px){.hero-v2 .hero-art{aspect-ratio:8/5}}
+
+/* Fotos de los profesores */
+.professor-photo{display:block;width:96px;height:96px;object-fit:cover;border-radius:50%;border:2px solid #e3d3b3}
+.professor-row{display:flex;align-items:center;gap:16px;margin:4px 0 14px}
+.professor-row .professor-photo{width:80px;height:80px;flex:none}
+.professor-row .affil{margin-bottom:4px}
+.professor-row .course-profile{margin:0}
