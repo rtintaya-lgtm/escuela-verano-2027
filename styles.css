@@ -67,3 +67,15 @@
 .course .course-profile{display:inline-block;margin:-6px 0 14px}
 
 .course-pending{border-style:dashed}.course-pending h3{color:#4f5d6d}.course-pending .prof{color:#6b7787;font-style:italic}
+
+/* Programa: horario semanal, horas en filas y días en columnas */
+.timetable-wrap{border:0;border-radius:0;margin:20px 0 44px}
+.timetable{border-collapse:collapse;width:100%;min-width:820px;font-size:.93rem;line-height:1.4;color:#43546a}
+.timetable th,.timetable td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.timetable thead th{color:var(--navy);font-weight:700;white-space:nowrap}
+.timetable thead td{border-bottom-color:transparent}
+.timetable tbody th{font-weight:400;white-space:nowrap;color:#43546a}
+.timetable strong{color:var(--navy)}
+.timetable small{display:block;font-size:.8rem;color:#697787}
+.timetable thead td,.timetable tbody th{position:sticky;left:0;background:#fff}
+@media(max-width:800px){.timetable{font-size:.87rem;min-width:760px}.timetable th,.timetable td{padding:11px 10px}}
